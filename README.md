@@ -1,3 +1,5 @@
+
+
 # Dockerized setup for Telegram MTProxy
 
 This repository contains a Docker setup for running an MTProxy server. MTProto Proxy is a protocol designed for accessing Telegram where it might be blocked or restricted. This setup allows you to deploy your own MTProxy instance quickly and securely.
@@ -14,7 +16,7 @@ In any provider service you can put the image link, the following parameters and
    docker run -d --name mtproxy -p 443:443 -p 8888:8888 mtproxy
    ```
 
-To see the generated ***SECTRET*** for the Proxy, you only need to check the logs of the container, it may depend on the service provider you use, but with plain docker is:
+To see the generated ***SECRET*** for the Proxy, you only need to check the logs of the container, it may depend on the service provider you use, but with plain docker is:
 
 ```bash
    docker logs mtproxy
